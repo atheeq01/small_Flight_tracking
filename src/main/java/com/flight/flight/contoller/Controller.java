@@ -13,7 +13,6 @@ import java.util.List;
 @RestController
 @RequestMapping
 public class Controller {
-
     private FlightServicesImple flightServicesImple;
 
     public Controller(FlightServicesImple flightServicesImple) {
